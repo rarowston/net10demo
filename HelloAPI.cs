@@ -75,5 +75,5 @@ public class SubData
     [Range(100, 999, ErrorMessage = "NestedNumber must be 3 digits (Base 10)")]
     public int NestedNumber { get; set; }
 
-    public DemoClass level3Nesting { get; set; }
+    public required DemoClass level3Nesting { get; set; }
 }

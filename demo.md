@@ -52,4 +52,3 @@ There are currently 4 types of supported directives
 These map to their equivalents in a csproj file.
 
 Coming Soon - #:include reference to allow for you to add other files. [github link](https://github.com/dotnet/sdk/pull/52347).
-
