@@ -61,13 +61,14 @@ public class Data
     [RegularExpression("beep|boop|blip|bleep", ErrorMessage = "Must be a computer sound")]
     public string? ComputerSound { get; set; }
 
+    [MaxLength(25)]
+    [MinLength(2, ErrorMessage ="Must use at least 2 characters, or leave null")]
     public string? OptionalContent { get; set; }
 
     [Range(10, 99)]
     public int Number { get; set; }
 
     public required SubData AdditionalData { get; set; }
-
 }
 
 public class SubData
