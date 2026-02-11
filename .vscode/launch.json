@@ -9,7 +9,12 @@
             "type": "dotnet",
             "request": "launch",
             "projectPath": "${workspaceFolder}/HelloAPI.cs"
+        },
+        {
+            "name": "C#: Validation API Debug",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}/HelloValidation.cs"
         }
-
     ]
 }
