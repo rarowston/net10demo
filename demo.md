@@ -4,7 +4,7 @@
 
 ### Running an app directly from a file
 
-Can just run an arbitrary C## File using SDK
+Can just run an arbitrary C# File using SDK (see [docs](https://learn.microsoft.com/en-us/dotnet/core/sdk/file-based-apps))
 
 ``` powershell
 dotnet run --file .\HelloWorld.cs
